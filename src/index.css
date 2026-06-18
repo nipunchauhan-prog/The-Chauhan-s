@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+}
+
+/* Custom scrollbar and utilities */
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #ffb703;
+  color: #0f2027;
+}
+
+body {
+  font-family: var(--font-sans);
+}

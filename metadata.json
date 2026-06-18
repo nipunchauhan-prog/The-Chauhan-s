@@ -1,0 +1,6 @@
+{
+  "name": "The Chauhans School",
+  "description": "Premium educational institution in Delhi focused on modern infrastructure, expert mentoring, and academic excellence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
